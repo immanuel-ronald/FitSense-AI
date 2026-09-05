@@ -1,0 +1,533 @@
+{
+  "users": [
+    {
+      "id": "usr-crew-1",
+      "email": "crew@refuelhub.com",
+      "passwordHash": "crew123",
+      "name": "RefuelHub Truck Crew",
+      "role": "vendor"
+    },
+    {
+      "id": "usr-runner-1",
+      "email": "runner@refuelhub.com",
+      "passwordHash": "runner123",
+      "name": "Arjun Mehta",
+      "role": "customer",
+      "phone": "9876543210"
+    }
+  ],
+  "location": {
+    "lat": 12.9757,
+    "lng": 77.5929,
+    "activeStopId": "cubbon",
+    "activeStopName": "Cubbon Park Main Gate (Runners Hub)",
+    "status": "Serving",
+    "speed": "0 km/h",
+    "heading": "North-East",
+    "temperature": "22°C",
+    "weatherCondition": "☀️ Clear Sky – Ideal Running Weather",
+    "isRainWarning": false,
+    "etaNextStop": "06:45 AM",
+    "nextStopName": "Kanteerava Stadium Track",
+    "lastUpdated": "2026-08-18T12:25:37.496Z",
+    "coldChainTemp": "3.8°C",
+    "coldChainStatus": "Optimal (Below 4°C)"
+  },
+  "routeStops": [
+    {
+      "id": "cubbon",
+      "name": "Cubbon Park Main Gate",
+      "lat": 12.9757,
+      "lng": 77.5929,
+      "time": "05:30 AM - 07:15 AM",
+      "expectedFootfall": "150-200 runners",
+      "active": true
+    },
+    {
+      "id": "kanteerava",
+      "name": "Kanteerava Stadium Track",
+      "lat": 12.9698,
+      "lng": 77.5935,
+      "time": "07:30 AM - 09:00 AM",
+      "expectedFootfall": "120-180 athletes",
+      "active": false
+    },
+    {
+      "id": "indiranagar",
+      "name": "Indiranagar 100ft Road",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "time": "09:30 AM - 11:30 AM",
+      "expectedFootfall": "80-120 cyclists",
+      "active": false
+    },
+    {
+      "id": "hsr",
+      "name": "HSR Layout Sector 1 Park",
+      "lat": 12.9116,
+      "lng": 77.6389,
+      "time": "05:00 PM - 07:30 PM",
+      "expectedFootfall": "100+ fitness runners",
+      "active": false
+    },
+    {
+      "id": "lalbagh",
+      "name": "Lalbagh West Gate",
+      "lat": 12.9494,
+      "lng": 77.5847,
+      "time": "Weekend Special 06:00 AM",
+      "expectedFootfall": "250+ marathoners",
+      "active": false
+    }
+  ],
+  "menuItems": [
+    {
+      "id": 1,
+      "name": "Protein Energy Ball",
+      "price": 29,
+      "category": "Snacks & Quick Bites",
+      "calories": 120,
+      "protein": "5g",
+      "carbs": "16g",
+      "fat": "4g",
+      "rating": 4.8,
+      "reviewCount": 42,
+      "prepTime": "1 min",
+      "popular": true
+    },
+    {
+      "id": 2,
+      "name": "Peanut Choco Bar",
+      "price": 49,
+      "category": "Snacks & Quick Bites",
+      "calories": 190,
+      "protein": "6g",
+      "carbs": "22g",
+      "fat": "9g",
+      "rating": 4.7,
+      "reviewCount": 38,
+      "prepTime": "1 min",
+      "popular": false
+    },
+    {
+      "id": 3,
+      "name": "Granola Cup",
+      "price": 79,
+      "category": "Snacks & Quick Bites",
+      "calories": 240,
+      "protein": "7g",
+      "carbs": "32g",
+      "fat": "9g",
+      "rating": 4.8,
+      "reviewCount": 35,
+      "prepTime": "1 min",
+      "popular": false
+    },
+    {
+      "id": 4,
+      "name": "Lemon Mint Detox",
+      "price": 59,
+      "category": "Healthy Drinks",
+      "calories": 45,
+      "protein": "0g",
+      "carbs": "11g",
+      "fat": "0g",
+      "rating": 4.7,
+      "reviewCount": 52,
+      "prepTime": "1 min",
+      "popular": true
+    },
+    {
+      "id": 5,
+      "name": "Cold Pressed Orange Juice",
+      "price": 119,
+      "category": "Healthy Drinks",
+      "calories": 110,
+      "protein": "2g",
+      "carbs": "24g",
+      "fat": "0g",
+      "rating": 4.8,
+      "reviewCount": 62,
+      "prepTime": "1 min",
+      "popular": false
+    },
+    {
+      "id": 6,
+      "name": "Green Cleanse Smoothie",
+      "price": 149,
+      "category": "Healthy Drinks",
+      "calories": 150,
+      "protein": "4g",
+      "carbs": "28g",
+      "fat": "2g",
+      "rating": 4.8,
+      "reviewCount": 48,
+      "prepTime": "2 min",
+      "popular": true
+    },
+    {
+      "id": 7,
+      "name": "Classic Banana Protein Shake",
+      "price": 199,
+      "category": "Shakes & Refuel Blends",
+      "calories": 320,
+      "protein": "28g",
+      "carbs": "34g",
+      "fat": "7g",
+      "rating": 4.9,
+      "reviewCount": 84,
+      "prepTime": "2 min",
+      "popular": true
+    },
+    {
+      "id": 8,
+      "name": "Choco Almond Muscle Shake",
+      "price": 249,
+      "category": "Shakes & Refuel Blends",
+      "calories": 410,
+      "protein": "32g",
+      "carbs": "38g",
+      "fat": "12g",
+      "rating": 4.9,
+      "reviewCount": 76,
+      "prepTime": "2 min",
+      "popular": true
+    },
+    {
+      "id": 9,
+      "name": "Berry Blast Recovery Shake",
+      "price": 299,
+      "category": "Shakes & Refuel Blends",
+      "calories": 360,
+      "protein": "30g",
+      "carbs": "42g",
+      "fat": "8g",
+      "rating": 5,
+      "reviewCount": 91,
+      "prepTime": "2 min",
+      "popular": true
+    },
+    {
+      "id": 10,
+      "name": "High-Protein Sprouts Bowl",
+      "price": 179,
+      "category": "Meals & Bowls",
+      "calories": 330,
+      "protein": "22g",
+      "carbs": "40g",
+      "fat": "8g",
+      "rating": 4.8,
+      "reviewCount": 57,
+      "prepTime": "3 min",
+      "popular": true
+    },
+    {
+      "id": 11,
+      "name": "Grilled Chicken Salad",
+      "price": 199,
+      "category": "Meals & Bowls",
+      "calories": 390,
+      "protein": "35g",
+      "carbs": "18g",
+      "fat": "16g",
+      "rating": 4.9,
+      "reviewCount": 69,
+      "prepTime": "4 min",
+      "popular": true
+    },
+    {
+      "id": 12,
+      "name": "Power Meal Bowl (Chicken/Paneer)",
+      "price": 299,
+      "category": "Meals & Bowls",
+      "calories": 560,
+      "protein": "40g",
+      "carbs": "48g",
+      "fat": "18g",
+      "rating": 5,
+      "reviewCount": 103,
+      "prepTime": "5 min",
+      "popular": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-0bf96108",
+      "customerName": "Demo",
+      "phone": "9881234567",
+      "items": [
+        "Green Cleanse Smoothie",
+        "Classic Banana Protein Shake"
+      ],
+      "date": "2026-09-04",
+      "time": "06:30",
+      "type": "preorder",
+      "pickupTime": "06:45 AM",
+      "isGroupOrder": false,
+      "groupName": "",
+      "paymentMethod": "Cash",
+      "total": 348,
+      "status": "pending",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_3874f7f0",
+      "loyaltyPointsEarned": 35
+    },
+    {
+      "id": "ord-2679d6e4",
+      "customerName": "Arjun Mehta",
+      "phone": "9876543210",
+      "items": [
+        "Cold Pressed Orange Juice (x2)"
+      ],
+      "total": 238,
+      "type": "preorder",
+      "pickupTime": "06:30 AM",
+      "pickupStop": "Cubbon Park Main Gate",
+      "isGroupOrder": false,
+      "groupName": "",
+      "paymentMethod": "Razorpay UPI (GPay)",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_0996d5af-2",
+      "status": "completed",
+      "date": "2026-09-04",
+      "time": "17:19",
+      "loyaltyPointsEarned": 24
+    },
+    {
+      "id": "ord-fd6b17b0",
+      "customerName": "Arjun Mehta",
+      "phone": "9876543210",
+      "items": [
+        "High-Protein Sprouts Bowl (x1)"
+      ],
+      "total": 179,
+      "type": "preorder",
+      "pickupTime": "06:30 AM",
+      "pickupStop": "Cubbon Park Main Gate",
+      "isGroupOrder": false,
+      "groupName": "",
+      "paymentMethod": "Razorpay UPI (GPay)",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_2ca6210e-9",
+      "status": "completed",
+      "date": "2026-08-23",
+      "time": "18:37",
+      "loyaltyPointsEarned": 18
+    },
+    {
+      "id": "ord-101",
+      "customerName": "Arjun Mehta",
+      "items": [
+        "Protein Shake (Whey Isolate)",
+        "Electrolyte Hydration Drink"
+      ],
+      "total": 208,
+      "status": "completed",
+      "type": "instant",
+      "pickupTime": "06:30 AM",
+      "isGroupOrder": false,
+      "date": "2026-08-18",
+      "time": "06:30",
+      "phone": "9876543210",
+      "paymentMethod": "Razorpay UPI",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_98127391",
+      "loyaltyPointsEarned": 20
+    },
+    {
+      "id": "ord-102",
+      "customerName": "Priya Sharma",
+      "items": [
+        "Cold-Pressed Recovery Juice",
+        "Oats & Greek Yogurt Bowl"
+      ],
+      "total": 218,
+      "status": "completed",
+      "type": "preorder",
+      "pickupTime": "07:00 AM",
+      "isGroupOrder": false,
+      "date": "2026-08-18",
+      "time": "06:45",
+      "phone": "9123456789",
+      "paymentMethod": "Razorpay UPI",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_88716253",
+      "loyaltyPointsEarned": 21
+    },
+    {
+      "id": "ord-103",
+      "customerName": "Deepak Iyer (Bengaluru Runners)",
+      "items": [
+        "Post-Run Marathoner Combo Box",
+        "Protein Shake (Whey Isolate)",
+        "Electrolyte Hydration Drink"
+      ],
+      "total": 507,
+      "status": "preparing",
+      "type": "preorder",
+      "pickupTime": "07:15 AM",
+      "isGroupOrder": true,
+      "groupName": "Bengaluru Runners Captain Order (12 Portions)",
+      "date": "2026-08-18",
+      "time": "07:00",
+      "phone": "9811223344",
+      "paymentMethod": "Razorpay UPI",
+      "paymentStatus": "paid",
+      "paymentTxnId": "pay_rzp_77461928",
+      "loyaltyPointsEarned": 50
+    }
+  ],
+  "members": [
+    {
+      "id": "mem-1",
+      "name": "Arjun Mehta",
+      "phone": "9876543210",
+      "email": "arjun@example.com",
+      "plan": "monthly",
+      "joinDate": "2025-01-15",
+      "nextBillingDate": "2026-09-15",
+      "status": "active",
+      "totalOrders": 26,
+      "streakCount": 4,
+      "loyaltyPoints": 282,
+      "freeRewardsAvailable": 0,
+      "referralCode": "ARJUN-RUNS",
+      "totalReferrals": 3,
+      "preferredStop": "Cubbon Park Main Gate"
+    },
+    {
+      "id": "mem-2",
+      "name": "Priya Sharma",
+      "phone": "9123456789",
+      "email": "priya@example.com",
+      "plan": "weekly",
+      "joinDate": "2025-02-10",
+      "nextBillingDate": "2026-08-20",
+      "status": "active",
+      "totalOrders": 12,
+      "streakCount": 5,
+      "loyaltyPoints": 150,
+      "freeRewardsAvailable": 1,
+      "referralCode": "PRIYA-FIT",
+      "totalReferrals": 1,
+      "preferredStop": "Indiranagar 100ft Road"
+    },
+    {
+      "id": "mem-3",
+      "name": "Rohan Nair",
+      "phone": "9765432198",
+      "email": "rohan@example.com",
+      "plan": "monthly",
+      "joinDate": "2025-01-20",
+      "nextBillingDate": "2026-09-20",
+      "status": "active",
+      "totalOrders": 18,
+      "streakCount": 2,
+      "loyaltyPoints": 180,
+      "freeRewardsAvailable": 0,
+      "referralCode": "ROHAN-PACE",
+      "totalReferrals": 4,
+      "preferredStop": "Kanteerava Stadium Track"
+    }
+  ],
+  "partners": [
+    {
+      "id": "part-1",
+      "name": "Bengaluru Runners Club",
+      "contactPerson": "Deepak Iyer",
+      "phone": "9811223344",
+      "email": "brc@runbengaluru.com",
+      "type": "Run Club",
+      "notes": "Weekly Sunday runs at Cubbon Park. 200+ members.",
+      "memberCount": 220,
+      "preferredStop": "Cubbon Park Main Gate",
+      "discountRate": "10% Group Discount"
+    },
+    {
+      "id": "part-2",
+      "name": "FitLife Nutrition",
+      "contactPerson": "Sneha Kapoor",
+      "phone": "9900112233",
+      "email": "sneha@fitlifenutrition.in",
+      "type": "Nutrition Brand",
+      "notes": "Protein powder & electrolyte partner. 15% discount on bulk orders.",
+      "memberCount": 450,
+      "preferredStop": "Indiranagar 100ft Road",
+      "discountRate": "15% Bulk Discount"
+    },
+    {
+      "id": "part-3",
+      "name": "Cyclothon Bengaluru",
+      "contactPerson": "Vijay Kumar",
+      "phone": "9855667788",
+      "email": "vijay@cyclothon.in",
+      "type": "Event Organizer",
+      "notes": "Monthly cycling events. Next event: March 15 at Kanteerava.",
+      "memberCount": 310,
+      "preferredStop": "Kanteerava Stadium Track",
+      "discountRate": "Event Catering Contract"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": 1,
+      "sender": "customer",
+      "name": "Arjun Mehta",
+      "text": "Hey RefuelHub! Will the truck be at Cubbon Park by 6 AM tomorrow?",
+      "time": "06:10 AM"
+    },
+    {
+      "id": 2,
+      "sender": "vendor",
+      "name": "RefuelHub Driver",
+      "text": "Yes Arjun! We are parked right by the Main Gate with chilled whey shakes ready!",
+      "time": "06:12 AM"
+    },
+    {
+      "id": 3,
+      "sender": "customer",
+      "name": "Deepak (Run Club)",
+      "text": "Pre-ordered 12 recovery packs for our 10K group. See you at 7:15 AM!",
+      "time": "06:25 AM"
+    },
+    {
+      "id": 4,
+      "sender": "vendor",
+      "name": "RefuelHub Truck Crew",
+      "text": "will see you soon",
+      "time": "06:08 pm"
+    },
+    {
+      "id": 5,
+      "sender": "customer",
+      "name": "Deepak (Run Club Captain)",
+      "text": "ok, thank youu",
+      "time": "06:08 pm"
+    },
+    {
+      "id": 6,
+      "sender": "vendor",
+      "name": "RefuelHub Crew 🚚",
+      "text": "Thanks Deepak (Run Club Captain)! Got your message: \"ok, thank youu\". We are active on location and ready to serve!",
+      "time": "06:08 pm"
+    }
+  ],
+  "spoilageLogs": [
+    {
+      "id": 1,
+      "date": "2026-08-10",
+      "item": "Fresh Fruit Juice",
+      "quantity": "4 bottles",
+      "cost": 160,
+      "reason": "Cold chain window exceeded at 28°C ambient"
+    },
+    {
+      "id": 2,
+      "date": "2026-08-11",
+      "item": "Greek Yogurt Bowls",
+      "quantity": "2 bowls",
+      "cost": 90,
+      "reason": "Unsold post morning rush"
+    }
+  ]
+}

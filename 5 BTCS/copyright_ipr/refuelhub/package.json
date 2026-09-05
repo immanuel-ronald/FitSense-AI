@@ -1,0 +1,10 @@
+{
+  "name": "refuelhub",
+  "version": "1.0.0",
+  "description": "RefuelHub – Mobile Food Truck Management App",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm start"
+  }
+}
