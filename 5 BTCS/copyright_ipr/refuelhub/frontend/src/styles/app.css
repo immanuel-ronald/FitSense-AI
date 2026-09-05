@@ -165,6 +165,20 @@
   transform: translateY(0);
 }
 
+.stop-marker { width: 14px; height: 14px; border: 2px solid var(--text-dim); border-radius: 50%; background: var(--surface2); }
+.stop-marker-active { border-color: var(--green); background: var(--green); box-shadow: 0 0 12px var(--green); }
+.truck-pulse { position: relative; display: flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--green); border-radius: 999px; background: var(--surface); color: var(--text); box-shadow: 0 0 18px rgba(151,196,89,.35); }
+.truck-pulse span { width: 9px; height: 9px; border-radius: 50%; background: var(--green); animation: marker-pulse 1.5s infinite; }
+@keyframes marker-pulse { 0% { box-shadow: 0 0 0 0 rgba(151,196,89,.7); } 70% { box-shadow: 0 0 0 12px rgba(151,196,89,0); } 100% { box-shadow: 0 0 0 0 rgba(151,196,89,0); } }
+.bar-chart { display: grid; gap: 14px; margin-top: 24px; }
+.bar-chart-item { display: grid; grid-template-columns: 64px 1fr 45px; gap: 10px; align-items: center; font-size: .75rem; color: var(--text-dim); }
+.bar-track { height: 10px; background: var(--surface3); border-radius: 99px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--green); border-radius: inherit; transition: width .25s ease; }
+.bar-chart-item b { color: var(--green); text-align: right; }
+.revenue-chart { height: 128px; margin-top: 22px; border-bottom: 1px solid var(--border); background: repeating-linear-gradient(to bottom, transparent 0 31px, rgba(180,178,169,.12) 32px); position: relative; }
+.revenue-line { position: absolute; inset: 18px 8px 22px; background: linear-gradient(145deg, transparent 12%, var(--teal) 13% 14%, transparent 15% 29%, var(--teal) 30% 31%, transparent 32% 48%, var(--teal) 49% 50%, transparent 51% 67%, var(--teal) 68% 69%, transparent 70% 82%, var(--teal) 83% 84%, transparent 85%); clip-path: polygon(0 78%, 16% 61%, 32% 68%, 48% 38%, 64% 52%, 80% 22%, 100% 4%, 100% 100%, 0 100%); background-color: rgba(93,202,165,.16); }
+.revenue-labels { position: absolute; bottom: -22px; left: 0; right: 0; display: flex; justify-content: space-between; color: var(--text-muted); font-size: .68rem; }
+
 .stat-card-hint {
   font-family: 'Space Mono', monospace;
   font-size: 0.65rem;

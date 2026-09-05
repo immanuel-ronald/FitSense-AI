@@ -1,22 +1,23 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg: #0a0a0a;
-  --surface: #141414;
-  --surface2: #1e1e1e;
-  --surface3: #282828;
-  --border: #2a2a2a;
-  --orange: #ff5c00;
-  --orange-dim: #cc4a00;
-  --orange-glow: rgba(255,92,0,0.15);
-  --green: #00e676;
-  --yellow: #ffd600;
-  --red: #ff1744;
-  --text: #f0f0f0;
-  --text-dim: #888;
-  --text-muted: #555;
-  --radius: 12px;
-  --radius-sm: 8px;
+  --bg: #12130f;
+  --surface: #1c1d18;
+  --surface2: #24251f;
+  --surface3: #2c2d25;
+  --border: #35372d;
+  --orange: #f0997b;
+  --orange-dim: #cf765c;
+  --orange-glow: rgba(240,153,123,0.14);
+  --green: #97c459;
+  --yellow: #ef9f27;
+  --red: #f0997b;
+  --text: #f2f1ec;
+  --text-dim: #b4b2a9;
+  --text-muted: #888780;
+  --teal: #5dcaa5;
+  --radius: 8px;
+  --radius-sm: 4px;
 }
 
 html { font-size: 16px; }
