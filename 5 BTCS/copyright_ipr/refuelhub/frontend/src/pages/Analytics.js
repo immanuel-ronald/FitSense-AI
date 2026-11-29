@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function Analytics({ onNavigate }) {
   const [data, setData] = useState(null);
@@ -77,16 +76,6 @@ export default function Analytics({ onNavigate }) {
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '24px' }}>
-        <div className="section-card analytics-chart-card">
-          <div className="section-card-header"><div className="section-card-title">Conversion by stop</div><span className="badge badge-green">Live route mix</span></div>
-          <div className="bar-chart" aria-label="Conversion by stop chart">
-            {stops.map(stop => <div className="bar-chart-item" key={stop.stop}><span>{stop.stop.split(' ')[0]}</span><div className="bar-track"><div className="bar-fill" style={{ width: `${Math.min(parseFloat(stop.conversion) * 3.5, 100)}%` }} /></div><b>{stop.conversion}</b></div>)}
-          </div>
-        </div>
-        <div className="section-card analytics-chart-card">
-          <div className="section-card-header"><div className="section-card-title">Revenue trend</div><span className="badge badge-yellow">Monthly run rate</span></div>
-          <div className="revenue-chart" aria-label="Revenue trend chart"><div className="revenue-line" /><div className="revenue-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
-        </div>
         {/* Footfall & Conversion by Athletic Hub */}
         <div className="section-card">
           <div className="section-card-header">

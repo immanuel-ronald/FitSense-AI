@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import RazorpayModal from '../components/RazorpayModal';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function CustomerApp({ currentUser, onSwitchToVendor }) {
   const [activeTab, setActiveTab] = useState('menu');

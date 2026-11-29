@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function LoginModal({ isOpen, onClose, onLoginSuccess }) {
   const [isRegister, setIsRegister] = useState(false);

@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function Dashboard({ onNavigate }) {
   const [stats, setStats] = useState(null);

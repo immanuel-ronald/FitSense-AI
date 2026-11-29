@@ -2,4 +2,8 @@ node_modules/
 build/
 backend/data/*.db
 backend/data/*.db-*
-.env
+**/.env
+**/.env.local
+**/.env.*.local
+*.log
+.DS_Store

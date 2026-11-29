@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function LiveLocation({ onNavigate }) {
   const [data, setData] = useState(null);
@@ -8,7 +7,6 @@ export default function LiveLocation({ onNavigate }) {
   const mapContainerRef = useRef(null);
   const leafletMapRef = useRef(null);
   const markerRef = useRef(null);
-  const routeRef = useRef(null);
 
   const fetchLocation = () => {
     fetch(`${API}/location`)
@@ -41,21 +39,17 @@ export default function LiveLocation({ onNavigate }) {
       routes.forEach(stop => {
         const icon = window.L.divIcon({
           className: 'custom-stop-icon',
-          html: `<div class="stop-marker ${stop.active ? 'stop-marker-active' : ''}"></div>`
+          html: `<div style="background:${stop.active ? '#ff5c00' : '#1e1e1e'}; color:white; border:2px solid ${stop.active ? '#00e676' : '#555'}; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; font-size:14px; box-shadow:0 0 10px rgba(0,0,0,0.5)">${stop.active ? '🚚' : '📍'}</div>`
         });
         window.L.marker([stop.lat, stop.lng], { icon })
           .addTo(map)
           .bindPopup(`<b>${stop.name}</b><br/>Time: ${stop.time}<br/>Footfall: ${stop.expectedFootfall}`);
       });
 
-      routeRef.current = window.L.polyline(routes.map(stop => [stop.lat, stop.lng]), {
-        color: '#97c459', weight: 3, opacity: 0.8, dashArray: '8 10'
-      }).addTo(map);
-
       // Add main food truck marker
       const truckIcon = window.L.divIcon({
         className: 'truck-marker',
-        html: '<div class="truck-pulse"><span></span><strong>RefuelHub</strong></div>'
+        html: `<div style="background:#ff5c00; color:white; padding:6px 12px; border-radius:20px; font-weight:bold; font-size:13px; border:2px solid white; box-shadow:0 4px 15px rgba(255,92,0,0.6); display:flex; align-items:center; gap:6px;">🚚 REFUEL HUB</div>`
       });
       markerRef.current = window.L.marker([loc.lat, loc.lng], { icon: truckIcon }).addTo(map);
 

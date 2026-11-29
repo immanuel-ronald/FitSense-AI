@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function VendorChat() {
   const [messages, setMessages] = useState([]);

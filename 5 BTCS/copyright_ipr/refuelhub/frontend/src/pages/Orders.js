@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 function CalendarView({ selectedDate, onSelectDate, orderDates }) {
   const [viewMonth, setViewMonth] = useState(new Date());

@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 const PARTNER_TYPES = ['Run Club', 'Nutrition Brand', 'Event Organizer', 'Gym / Academy', 'Sponsor', 'Other'];
 

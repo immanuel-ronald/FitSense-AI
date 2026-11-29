@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-
-const API = 'http://localhost:5000/api';
+import { API } from '../config';
 
 export default function RazorpayModal({ isOpen, onClose, amount, orderDetails, onPaymentSuccess }) {
   const [processing, setProcessing] = useState(false);
@@ -13,7 +12,6 @@ export default function RazorpayModal({ isOpen, onClose, amount, orderDetails, o
     setProcessing(true);
 
     try {
-      // Step 1: Create Razorpay Order
       const res1 = await fetch(`${API}/payments/create-order`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -24,31 +22,22 @@ export default function RazorpayModal({ isOpen, onClose, amount, orderDetails, o
         })
       });
       const orderData = await res1.json();
+      if (!res1.ok) throw new Error(orderData.error || 'Unable to create payment order');
 
-      // Step 2: Simulate Payment Gateway verification
-      setTimeout(async () => {
-        const res2 = await fetch(`${API}/payments/verify`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            razorpayOrderId: orderData.razorpayOrderId,
-            paymentMethod: `Razorpay UPI (${upiApp})`
-          })
-        });
-        const verifyData = await res2.json();
+      const res2 = await fetch(`${API}/payments/verify`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ razorpayOrderId: orderData.razorpayOrderId, paymentMethod: `Razorpay UPI (${upiApp})` })
+      });
+      const verifyData = await res2.json();
+      if (!res2.ok) throw new Error(verifyData.error || 'Payment verification failed');
 
-        setProcessing(false);
-        setTxnSuccess(true);
-
-        setTimeout(() => {
-          onPaymentSuccess({
-            paymentMethod: `Razorpay UPI (${upiApp})`,
-            paymentTxnId: verifyData.transactionId,
-            paymentStatus: 'paid'
-          });
-          onClose();
-        }, 1400);
-      }, 1200);
+      setProcessing(false);
+      setTxnSuccess(true);
+      setTimeout(() => {
+        onPaymentSuccess({ paymentMethod: `Razorpay UPI (${upiApp})`, paymentTxnId: verifyData.transactionId, paymentStatus: 'paid' });
+        onClose();
+      }, 700);
     } catch (err) {
       setProcessing(false);
       alert('Payment simulation failed: ' + err.message);

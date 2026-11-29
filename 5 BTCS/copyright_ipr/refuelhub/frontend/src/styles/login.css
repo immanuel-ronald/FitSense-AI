@@ -3,37 +3,39 @@
   display: grid;
   place-items: center;
   padding: 24px;
-  background: #12130f;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(255,107,26,.14), transparent 26%),
+    linear-gradient(135deg, #07111f, #101d2d);
   color: #f2f1ec;
 }
 
 .login-panel {
   width: min(100%, 440px);
   padding: 40px;
-  background: #1c1d18;
-  border: 1px solid #35372d;
-  border-radius: 8px;
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  background: rgba(16,28,45,.96);
+  border: 1px solid #26384d;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
 }
 
 .login-kicker {
   margin-bottom: 12px;
-  color: #97c459;
+  color: #ff7a1a;
   font-size: 0.76rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-.login-panel h1 { margin-bottom: 8px; font-size: 2.5rem; }
+.login-panel h1 { margin-bottom: 8px; font-size: 2.5rem; font-family: Georgia, serif; }
 .login-copy { margin-bottom: 28px; color: #b4b2a9; }
 .login-panel form { display: grid; gap: 10px; }
 .login-panel label { color: #b4b2a9; font-size: 0.86rem; }
 .login-panel input {
   width: 100%;
   padding: 12px 14px;
-  border: 1px solid #4a4c40;
-  border-radius: 4px;
-  background: #12130f;
+  border: 1px solid #3a4a5c;
+  border-radius: 7px;
+  background: #091421;
   color: #f2f1ec;
 }
 .login-panel button {
@@ -41,10 +43,20 @@
   padding: 13px 16px;
   border: 0;
   border-radius: 4px;
-  background: #97c459;
-  color: #12130f;
+  background: #ff7a1a;
+  color: #fff;
   cursor: pointer;
   font-weight: 700;
 }
 .login-panel button:disabled { opacity: 0.6; cursor: wait; }
 .login-error { color: #f0997b; font-size: 0.86rem; }
+.login-actions { display: grid; gap: 10px; margin-top: 20px; text-align: center; }
+.login-link, .login-customer-button { border: 0; background: transparent; color: #b4b2a9; cursor: pointer; font-size: 0.86rem; }
+.login-link:hover, .login-customer-button:hover { color: #ff7a1a; }
+.login-customer-button { padding-top: 12px; border-top: 1px solid #26384d; color: #ff7a1a; }
+
+@media (max-width: 480px) {
+  .login-page { padding: 12px; align-items: start; }
+  .login-panel { margin-top: 24px; padding: 28px 20px; }
+  .login-panel h1 { font-size: 2rem; }
+}

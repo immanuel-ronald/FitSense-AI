@@ -12,7 +12,9 @@ const ENTITY_TABLES = {
   members: 'members',
   partners: 'partners',
   chatMessages: 'chat_messages',
-  spoilageLogs: 'spoilage_logs'
+  spoilageLogs: 'spoilage_logs',
+  badges: 'badges',
+  checkins: 'checkins'
 };
 
 function createDatabase() {
@@ -28,6 +30,8 @@ function createDatabase() {
     CREATE TABLE IF NOT EXISTS partners (id TEXT PRIMARY KEY, data TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS chat_messages (id TEXT PRIMARY KEY, data TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS spoilage_logs (id TEXT PRIMARY KEY, data TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS badges (id TEXT PRIMARY KEY, data TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS checkins (id TEXT PRIMARY KEY, data TEXT NOT NULL);
   `);
   return database;
 }
@@ -74,7 +78,21 @@ function initDB() {
   const database = createDatabase();
   const seeded = database.prepare('SELECT 1 FROM location WHERE id = 1').get();
   database.close();
-  if (seeded) return;
+  if (seeded) {
+    const currentDatabase = createDatabase();
+    const data = loadDatabase(currentDatabase);
+    currentDatabase.close();
+    const admin = data.users.find(user => user.id === 'usr-admin');
+    const adminUsername = process.env.ADMIN_USERNAME || 'admin';
+    const adminPassword = process.env.ADMIN_PASSWORD || 'refuelhub2026';
+    if (admin && (admin.username !== adminUsername || admin.email !== (process.env.ADMIN_EMAIL || admin.email) || admin.passwordHash !== adminPassword)) {
+      admin.username = adminUsername;
+      admin.email = process.env.ADMIN_EMAIL || (adminUsername.includes('@') ? adminUsername : admin.email);
+      admin.passwordHash = adminPassword;
+      saveDB(data);
+    }
+    return;
+  }
 
   const legacyData = parseLegacyData();
   if (!legacyData) throw new Error('No seed data found for RefuelHub database');
@@ -85,7 +103,7 @@ function initDB() {
     legacyData.users.unshift({
       id: 'usr-admin',
       username: adminUsername,
-      email: 'admin@refuelhub.local',
+      email: process.env.ADMIN_EMAIL || (adminUsername.includes('@') ? adminUsername : 'admin@refuelhub.local'),
       passwordHash: adminPassword,
       name: 'RefuelHub Vendor',
       role: 'vendor'
