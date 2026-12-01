@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta property="og:type" content="product" />
+    <meta property="og:image" content="https://images.example.test/cotton-tee.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Everyday Cotton T-Shirt",
+        "brand": { "name": "Northstar" },
+        "category": "Clothing",
+        "offers": { "price": "549", "priceCurrency": "INR" },
+        "additionalProperty": [{ "@type": "PropertyValue", "name": "Size", "value": "S" }],
+        "hasVariant": [{ "@type": "Product", "size": "M" }]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="centerCol">
+      <span id="bylineInfo">Brand: Northstar</span>
+      <h1 id="productTitle">Everyday Cotton T-Shirt</h1>
+      <div id="variation_size_name">
+        <button aria-label="Size Small">Small</button>
+        <button aria-label="Size Medium">Medium</button>
+        <button aria-label="Size Large" disabled>Large</button>
+      </div>
+      <span class="a-offscreen">₹549</span>
+      <img id="landingImage" src="https://images.example.test/cotton-tee.jpg" />
+    </div>
+  </body>
+</html>

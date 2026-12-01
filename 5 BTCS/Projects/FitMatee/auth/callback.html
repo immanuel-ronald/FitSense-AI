@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <title>Confirm your email · FitSense AI</title>
+    <style>
+      #callback-fallback {
+        max-width: 34rem;
+        margin: 12vh auto;
+        padding: 2rem;
+        border: 1px solid #dbe3ee;
+        border-radius: 1.25rem;
+        background: #fff;
+        color: #14213d;
+        font: 16px/1.6 system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="callback-fallback" role="status">
+      <strong>FitSense AI confirmation</strong>
+      <p>The callback is starting. If this message remains, the page could not initialize. Ensure the local Vite server is running, then reopen the latest email link.</p>
+    </section>
+    <div id="root"></div>
+    <script type="module" src="/src/auth/callback.tsx"></script>
+  </body>
+</html>

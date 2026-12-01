@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "FitSense AI",
+  "version": "0.1.0",
+  "description": "A privacy-first clothing size assistant.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "FitSense AI",
+    "default_popup": "index.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
